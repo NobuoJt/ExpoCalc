@@ -1,5 +1,7 @@
 # ExpoCalc - Camera Exposure Calculator
 
+> 詳細・運用メモ: [docs/README.md](docs/README.md)
+
 ExpoCalcは、カメラの露出に関するパラメータを計算するインタラクティブなWebアプリケーションです。React、TypeScript、Viteで構築されたモダンなカメラ露出計算機です。
 
 ![image](https://github.com/user-attachments/assets/a43c690e-9403-4121-8ed1-a3e2316fc764)
