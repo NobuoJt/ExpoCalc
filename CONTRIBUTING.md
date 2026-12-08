@@ -1,6 +1,6 @@
 # 開発ルール
 
-このリポジトリは個人開発です。全体ルールは `server-nobuo/PROJECT-RULES.md` を参照。
+このリポジトリは個人開発です。全体ルールは `~/server-build/docs/PROJECT-RULES.md` を参照。
 
 - Node.js は **pnpm** を使う（`npm` / `yarn` を混在させない）。
 - 依存追加後は `pnpm install` し、`pnpm-lock.yaml` をコミットする。

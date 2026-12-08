@@ -34,17 +34,17 @@ pnpm build
 
 ## 運用
 
-- サーバー上の unit は無い。公開・TLS・DNS は Cloudflare Pages と server-nobuo の `SERVICE.md` を正とする。
+- サーバー上の unit は無い。公開・TLS・DNS は Cloudflare Pages と `~/server-build/docs/SERVICE.md` を正とする。
 - ロールバックは Cloudflare Pages のデプロイ履歴、または `git revert` で行う。
 - 秘密情報は持たない。`.env` を追加しない。
 
 ## 既知の制約
 
 - 詳細な設計書・運用手順はまだ無い。必要になったら `architecture.md` / `operations.md` / `completion-log.md` を追加する。
-- Service Worker は使っていない。追加する場合は server-nobuo の `PROJECT-RULES.md` §11.4 に従う。
+- Service Worker は使っていない。追加する場合は `~/server-build/docs/PROJECT-RULES.md` §11.4 に従う。
 
 ## 参照
 
 - `../README.md`
-- `../AGENTS.md` は無い。全体規約は server-nobuo の `PROJECT-RULES.md`
-- server-nobuo: `SERVICE.md`（公開 URL・Pages）
+- `../AGENTS.md` は無い。全体規約は `~/server-build/docs/PROJECT-RULES.md`
+- `~/server-build/docs/SERVICE.md`（公開 URL・Pages）
