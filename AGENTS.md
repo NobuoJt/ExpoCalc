@@ -1,6 +1,6 @@
 # AGENTS.md
 
-AI エージェントがこのリポジトリを触るときの要点。全体規約は server-nobuo の `PROJECT-RULES.md`（§4 Git / §8 Definition of Done / §11 Web フロントエンド）。
+AI エージェントがこのリポジトリを触るときの要点。全体規約は `~/server-build/docs/PROJECT-RULES.md`（§4 Git / §8 Definition of Done / §11 Web フロントエンド）。
 
 ## このリポジトリについて
 
@@ -44,3 +44,10 @@ pnpm licenses   # OSS 一覧を src/generated/licenses.json に生成
 - コード・UI・設定を変えたら `package.json` の patch を +1 する。
 - `README.md` と `docs/README.md` を同じコミットで更新する。
 - コミットは Conventional Commits。要約は日本語でよい。push は指示があるまでしない。
+
+## 肥大化の抑制
+
+- 追加より先に削る。置き換えた記述、使わなくなった script / flag / 依存 / 互換コードは同じコミットで削除する。
+- 日付入りの分析は結論だけ本体へ、詳細は `docs/archive/YYYY/` へ移す。
+- 予算・archive・削除の手順: `~/server-build/docs/PROJECT-RULES.md` §16 と `~/server-build/docs/runbooks/hygiene.md`。
+  検出は `~/server-build/scripts/nobuo-hygiene`、スキルは `repo-hygiene`。
